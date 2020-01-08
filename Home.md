@@ -22,5 +22,8 @@ implementation fileTree(dir: 'libs', include: ['*.jar'])
     implementation "com.android.support:design:${var}"
     implementation 'com.google.android.gms:play-services-location:17.0.0'
 
+Uygulama çalıştırıldığında aşağıdaki kod bölümüne istenilen numaranın yazılması gerekmektedir.
 
+ String number = "XXXXXXX";  // The number on which you want to send SMSstartActivity(new 
+ Intent(Intent.ACTION_VIEW, Uri.fromParts("sms", number, null)));
 
