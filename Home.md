@@ -2,10 +2,12 @@
 Bu çalışma kapsamında da geofencing kullanılarak güvenli bölge tasarlanmıştır. Çalışmaya göre gps haritası üzerinde dört nokta belirlenerek polygon alanı oluşturulur.Hareket eden konum üzerinde cihaz bu alan içerisine girdiğinde program otomatik olarak istenilen kişiye mesaj göndermektedir.
 # **2.DONANIM**
 Android Cihazlar
+
 Android Studio AVD Manager
 # **3.YAZILIM**
 Bu çalışma GPS GUI kullanılarak Android Studio ortamında geliştirilmiştir. Elde edilen konum verileri ile güvenli bölge oluşturulmuştur.  Çalışmada gerçek zamanlı konum verileri kullanılmıştır. Uygulama üzerinde koordinatlar arası mesafe hesabı yapılmış ve polygonun içine girilip girilmediği veya dışına çıkıp çıkılmadığı kontrol edilmiştir.
-Uygulamayı çalıştırmak için Android Studio programını kullanabilirsiniz
+Uygulamayı çalıştırmak için Android Studio programını kullanabilirsiniz.
+
 https://developer.android.com/studio/?gclid=CjwKCAiAmNbwBRBOEiwAqcwwpcP9VA8ReWUW7uMpIWvx-HowWJpjiTJu3TSznYXm03VwxQaF2t4jUhoCwCEQAvD_BwE
 GPS GUI ve Java kütüphanelerinin kullanılabilmesi için Android Studio - > File ->Project Structure ->Depencencies bölümünde aşağıdaki kütüphanelerin implement edilmesi gerekmektedir.
 
