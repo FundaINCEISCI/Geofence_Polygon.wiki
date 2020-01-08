@@ -27,6 +27,6 @@ Uygulama çalıştırıldığında aşağıdaki kod bölümüne istenilen numara
  String number = "XXXXXXX";  // The number on which you want to send SMSstartActivity(new 
  Intent(Intent.ACTION_VIEW, Uri.fromParts("sms", number, null)));
 
-# **4.REFERANSLA**
+# **4.REFERANSLAR**
 
 https://github.com/googlemaps/android-samples/blob/master/ApiDemos/java/app/src/main/java/com/example/mapdemo/PolygonDemoActivity.java
