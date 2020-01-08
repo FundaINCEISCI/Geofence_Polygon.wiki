@@ -9,6 +9,7 @@ Bu çalışma GPS GUI kullanılarak Android Studio ortamında geliştirilmiştir
 Uygulamayı çalıştırmak için Android Studio programını kullanabilirsiniz.
 
 https://developer.android.com/studio/?gclid=CjwKCAiAmNbwBRBOEiwAqcwwpcP9VA8ReWUW7uMpIWvx-HowWJpjiTJu3TSznYXm03VwxQaF2t4jUhoCwCEQAvD_BwE
+
 GPS GUI ve Java kütüphanelerinin kullanılabilmesi için Android Studio - > File ->Project Structure ->Depencencies bölümünde aşağıdaki kütüphanelerin implement edilmesi gerekmektedir.
 
 implementation fileTree(dir: 'libs', include: ['*.jar'])
